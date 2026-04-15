@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Data Center Visual Anomaly Detection Repository"
+message: "If you use this repository, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: "Li"
+    given-names: "Bo"
+  - family-names: "Li"
+    given-names: "Hong"
+  - family-names: "Li"
+    given-names: "Qingwen"
+repository-code: "https://github.com/INSERT_USERNAME/data-center-visual-anomaly-detection"
+abstract: "Repository structure and dataset release package supporting the manuscript on abnormal behavior detection in data centers."
+license: "CC-BY-4.0"

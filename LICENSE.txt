@@ -1,0 +1,10 @@
+Suggested license text
+
+For metadata, documentation, and repository structure:
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+For code, if added:
+MIT License
+
+Important:
+Before publishing the image assets, the authors must confirm that they have the legal right to redistribute every image included in the dataset.

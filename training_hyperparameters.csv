@@ -1,0 +1,12 @@
+parameter,value
+Epochs,50
+Batch size,32
+Optimizer,Adam
+Initial learning rate,0.0001
+Loss function,Binary cross-entropy
+Dropout,0.3
+Repeats,5
+Threshold selection,Validation ROC analysis with Youden index
+Hardware,NVIDIA RTX 3060 GPU
+Approximate complexity,3.8 GFLOPs
+Average inference time,22 ms per image

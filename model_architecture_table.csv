@@ -1,0 +1,9 @@
+layer,output_size,description
+Input,224×224×3,RGB image tensor
+Convolutional block 1,112×112×64,Convolution + batch normalization + ReLU + max pooling
+Convolutional block 2,56×56×128,Convolution + batch normalization + ReLU + max pooling
+Convolutional block 3,28×28×256,Convolution + batch normalization + ReLU + max pooling
+Flatten,-,Feature vector reshaping
+Fully connected layer,256,Dense feature projection
+Latent vector,128,Compact representation
+Output,1,Sigmoid anomaly probability
