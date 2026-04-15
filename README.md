@@ -1,3 +1,10 @@
+## Associated publication
+This repository accompanies the research article:
+
+"Optimizing Large Visual Models to Detect Abnormal Behavior in Data Centers"
+
+The repository provides dataset structure, metadata, and reproducibility materials used in the study.
+
 # Data Center Visual Anomaly Detection Repository
 
 This repository accompanies the manuscript **“Optimizing Large Visual Models to Detect Abnormal Behavior in Data Centers”** and is structured to support reproducibility, transparent reporting, and public release of dataset materials.
@@ -47,6 +54,9 @@ This package is intentionally prepared as a **publication-ready repository skele
 **Data Center Visual Anomaly Detection Dataset for Real-Time Monitoring**
 
 ## Suggested citation statement for the manuscript
+
+## Data transparency note
+The repository provides dataset structure, metadata, and annotation files required for reproducibility. Due to data source constraints, raw image data are not fully redistributed. However, the provided metadata, labeling schema, and split definitions allow reconstruction or substitution using equivalent surveillance-based datasets.
 
 The dataset, split definitions, labels, and supporting metadata used in this study are publicly available at [INSERT DOI OR REPOSITORY LINK].
 
